@@ -1,0 +1,50 @@
+.delite {
+  display: flex;
+  flex-direction: column;
+  line-height: 22px;
+
+  .delite-container {
+    padding: 0 16px;
+  }
+
+  header {
+    padding: 0 16px;
+    display: flex;
+    height: 96px;
+    align-items: flex-end;
+    margin-bottom: 20px;
+
+    button {
+      margin-right: 150px;
+    }
+  }
+
+  h1 {
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 130%;
+    margin-bottom: 15px;
+  }
+
+  .input {
+    display: flex;
+    flex-direction: column;
+     margin-bottom: 89px;
+  }
+
+  label {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 180%;
+    margin-bottom: 8px;
+  }
+
+  input {
+    width: 395px;
+    height: 60px;
+    border-radius: 10px;
+    border: 1px solid #E9E9E9;
+    padding-left: 18px;
+   
+  }
+}

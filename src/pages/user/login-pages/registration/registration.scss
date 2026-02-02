@@ -1,0 +1,108 @@
+.registration {
+  padding: 0 16px;
+
+  .password-wrapper {
+    position: relative;
+    width: 100%;
+  }
+
+  .password-wrapper.invalid svg {
+    color: #ba1010;
+  }
+
+  .locker {
+    position: absolute;
+    top: 25px;
+    left: 20px;
+  }
+
+  .call {
+    position: absolute;
+    top: 26px;
+    left: 20px;
+  }
+
+  .registration-form {
+    input {
+      padding-left: 60px;
+    }
+  }
+
+  .form-input.registration-input--phone.invalid {
+    color: #ba1010;
+  }
+
+  .form-input.registration-input--pass.invalid {
+    color: #ba1010;
+  }
+
+  .show-password.active {
+    svg {
+      color: #000;
+    }
+  }
+
+  .show-password {
+    svg {
+      position: absolute;
+      right: 46px;
+      top: 25px;
+      color: #a7a9b7;
+    }
+  }
+
+  .show-repeat.active {
+    svg {
+      color: #000;
+    }
+  }
+
+  .show-repeat {
+    svg {
+      position: absolute;
+      right: 46px;
+      top: 24px;
+      color: #a7a9b7;
+    }
+  }
+  .registration-form {
+    h1 {
+      margin-bottom: 51px;
+      font-weight: 500;
+      font-size: 30px;
+      margin-top: 20px;
+    }
+  }
+
+  header {
+    margin-top: 45px;
+  }
+
+  .registration-agree {
+    text-align: center;
+    font-size: 14px;
+    line-height: 160%;
+    color: #a7a9b7;
+    margin-top: 45px;
+  }
+
+  .registration-btn {
+    border-radius: 10px;
+    width: 396px;
+    height: 64px;
+    background-color: #3776f6;
+    color: #ffffff;
+    font-size: 18px;
+    margin-bottom: 34px;
+  }
+
+  .registration-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .forgot-password {
+    display: flex;
+    justify-content: center;
+  }
+}

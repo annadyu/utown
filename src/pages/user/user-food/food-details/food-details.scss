@@ -1,0 +1,214 @@
+.food-details {
+  line-height: 110%;
+
+  .img-box {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    height: 418px;
+    height: 295px;
+    border-radius: 25px;
+    padding-bottom: 30px;
+    margin-top: 5px;
+
+    .rating-box::before {
+      position: absolute;
+      display: block;
+      content: "";
+      width: 24px;
+      height: 24px;
+      top: 16px;
+      left: 8px;
+      background-image: url(/src/assets/icons/Verified-Icon.svg);
+    }
+    .rating-box {
+      margin-right: 8px;
+      position: relative;
+      width: 95px;
+      height: 55px;
+      background-color: #fff;
+      border-radius: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .rating {
+      margin-left: 20px;
+      font-weight: 600;
+      line-height: 110%;
+    }
+
+    .orders {
+      margin-left: 20px;
+      color: #b8b8b8;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .delivery-info {
+      margin-right: 8px;
+      position: relative;
+      width: 116px;
+      height: 55px;
+      border-radius: 10px;
+      background-color: #fff;
+      padding-left: 40px;
+      padding-top: 10px;
+    }
+
+    .delivery-info::before {
+      position: absolute;
+      content: "";
+      display: block;
+      width: 17.6px;
+      height: 15.5px;
+      top: 20px;
+      left: 11px;
+      background-image: url(/src/assets/icons/little-deliver.svg);
+    }
+
+    .time {
+      font-weight: 600;
+      font-size: 18px;
+    }
+
+    .minutes {
+      color: #b8b8b8;
+      font-weight: 600;
+      font-size: 14px;
+    }
+  }
+
+  .more-info {
+    width: 55px;
+    height: 55px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    margin-right: 8px;
+  }
+
+  .like {
+    width: 55px;
+    height: 55px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+  }
+
+  h1 {
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 100%;
+    margin-top: 41px;
+    margin-bottom: 12px;
+  }
+
+  .details {
+    font-size: 18px;
+    line-height: 110%;
+    margin-bottom: 28px;
+  }
+
+  .min-order {
+    position: relative;
+    font-size: 18px;
+    line-height: 110%;
+    margin-bottom: 24px;
+    margin-left: 50px;
+  }
+
+  .min-order::before {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 24px;
+    height: 24px;
+    top: -3px;
+    left: -45px;
+    background-image: url(/src/assets/icons/info-circle.svg);
+  }
+
+  .working-time {
+    position: relative;
+    font-size: 18px;
+    line-height: 110%;
+    margin-left: 50px;
+    margin-bottom: 46px;
+  }
+
+  .working-time::before {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 24px;
+    height: 24px;
+    top: -2px;
+    left: -45px;
+    background-image: url(/src/assets/icons/Clock.svg);
+  }
+
+  .details-container {
+    padding: 0 16px;
+  }
+
+  .like {
+    color: #292d32;
+  }
+
+  .like.active {
+    color: #ce0000;
+  }
+
+  .more-btn {
+    position: relative;
+  }
+  .menu {
+    position: absolute;
+    top: 158px;
+    left: 73px;
+    display: flex;
+    flex-direction: column;
+    background: #edededcc;
+    width: 254px;
+    height: 140px;
+    border-radius: 12px;
+
+    a {
+      padding-top: 10px;
+      padding-left: 18px;
+      text-align: left;
+      font-size: 17px;
+      line-height: 22px;
+      letter-spacing: -0.41px;
+      border-bottom: 0.5px solid #3c3c435c;
+      height: 44px;
+    }
+
+    button {
+      padding-left: 18px;
+      text-align: left;
+      font-size: 17px;
+      line-height: 22px;
+      letter-spacing: -0.41px;
+      border-bottom: 0.5px solid #3c3c435c;
+      height: 44px;
+    }
+
+    .danger {
+      color: #ff3b30;
+      border-top: 10px solid #14141426;
+      border-bottom: 0px;
+    }
+  }
+
+  .search {
+    position: absolute;
+    margin-bottom: 15px;
+  }
+}

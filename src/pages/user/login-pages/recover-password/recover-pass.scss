@@ -1,0 +1,38 @@
+.recover {
+  padding: 0 16px;
+  input {
+    padding-left: 60px;
+  }
+
+  header {
+    margin-top: 70px;
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    margin-bottom: 51px;
+  }
+
+  .recover-form {
+    input {
+      padding-left: 60px;
+      width: 395px;
+      height: 60px;
+      border-radius: 10px;
+      border: 1px solid #eaeaea;
+      margin-bottom: 15px;
+      margin-top: 15px;
+    }
+  }
+
+  .reset-inputs {
+    position: relative;
+    width: 100%;
+  }
+
+  .call {
+    position: absolute;
+    top: 53px;
+    left: 20px;
+  }
+}

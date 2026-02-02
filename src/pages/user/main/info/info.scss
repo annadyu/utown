@@ -1,0 +1,27 @@
+.info {
+  display: flex;
+  flex-direction: column;
+  background-color: #323232;
+  color: #fff;
+
+  .info-container {
+    padding: 0 16px;
+  }
+
+  h1 {
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 130%;
+    margin: 25px 0;
+  }
+
+  .info-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  li {
+    margin-bottom: 18px;
+  }
+}

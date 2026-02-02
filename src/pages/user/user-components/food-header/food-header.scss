@@ -1,0 +1,12 @@
+.food-header {
+  height: 97px;
+  background-color: #8a7ed6;
+  display: flex;
+  align-items: flex-end;
+  padding: 0 13px 16px;
+  justify-content: space-between;
+
+  .food-logo {
+    display: flex;
+  }
+}

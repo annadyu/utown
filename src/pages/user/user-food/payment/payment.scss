@@ -1,0 +1,226 @@
+.payment {
+  display: flex;
+  flex-direction: column;
+
+  .payment-container {
+    padding: 0 16px;
+  }
+
+  h1 {
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0px;
+    margin-top: 41px;
+    margin-bottom: 36px;
+  }
+
+  h4 {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0px;
+    margin-bottom: 17px;
+  }
+
+  .details {
+    padding-left: 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #f4f4f4;
+    width: 396px;
+    height: 55px;
+    border-radius: 10px;
+    margin-bottom: 17px;
+  }
+
+  .details p {
+    font-size: 18px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0px;
+  }
+
+  .details span {
+    color: #b8b8b8;
+    font-size: 14px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0px;
+  }
+
+  .delivery {
+    position: relative;
+    font-size: 18px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0px;
+    padding-left: 55px;
+  }
+
+  .delivery::before {
+    position: absolute;
+    display: block;
+    content: "";
+    width: 20px;
+    height: 18px;
+    top: 20px;
+    left: 20px;
+    background-image: url(/src/assets/icons/deliver-black.svg);
+  }
+
+  .address {
+    position: relative;
+  }
+
+  .address::before {
+    position: absolute;
+    display: block;
+    content: "";
+    width: 24px;
+    height: 24px;
+    top: 16px;
+    left: 18px;
+    background-image: url(/src/assets/icons/map.svg);
+  }
+
+  .note {
+    position: relative;
+  }
+
+  .note-container {
+    position: relative;
+  }
+
+  .note-menu {
+    position: absolute;
+    z-index: 100;
+    background: #edededce;
+    border-radius: 12px;
+    padding: 10px;
+
+    button {
+      width: 100%;
+      text-align: left;
+      font-size: 17px;
+      line-height: 22px;
+      letter-spacing: -0.41px;
+      border-bottom: 0.5px solid #3c3c435c;
+      height: 44px;
+    }
+  }
+
+  .note:before {
+    position: absolute;
+    display: block;
+    content: "";
+    width: 24px;
+    height: 24px;
+    top: 16px;
+    left: 18px;
+    background-image: url(/src/assets/icons/Warning.svg);
+  }
+
+  .bank {
+    position: relative;
+  }
+
+  .bank::before {
+    position: absolute;
+    display: block;
+    content: "";
+    width: 24px;
+    height: 24px;
+    top: 16px;
+    left: 18px;
+    background-image: url(/src/assets/icons/Bank.svg);
+  }
+
+  li {
+    margin-bottom: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  li h5 {
+    font-size: 18px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0px;
+  }
+
+  li .price {
+    font-size: 18px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0px;
+  }
+
+  .pay-btn {
+    position: fixed;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: #fff;
+    justify-content: center;
+    margin-top: auto;
+    border: 1px solid #c3c3c3;
+    height: 135px;
+    width: 428px;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+
+    button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      margin-top: 15px;
+      width: 396px;
+      height: 64px;
+      background-color: #3776f6;
+      color: #fff;
+      margin-left: 16px;
+      font-weight: 600;
+      font-size: 18px;
+    }
+
+    .sum {
+      margin-right: 24px;
+      margin-left: 16px;
+      font-weight: 400;
+      font-size: 24px;
+      line-height: 110.00000000000001%;
+      letter-spacing: 0px;
+    }
+  }
+}
+
+.payment-loading {
+  background-color: #000000f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  .loading-ing {
+    animation: spin 1s linear infinite;
+    
+  }
+
+  @keyframes spin {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  p {
+    margin-top: 56px;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0px;
+    color: #fff;
+  }
+}

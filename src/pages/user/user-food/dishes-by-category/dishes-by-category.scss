@@ -1,0 +1,75 @@
+.category {
+  background-color: #8a7ed6;
+  .dishes-category {
+    background-color: #fff;
+    height: 100vh;
+    padding: 0 16px;
+    line-height: 110%;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    h1 {
+      margin-top: 26px;
+      margin-bottom: 23px;
+    }
+
+    .details-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    img {
+      width: 140px;
+      height: 140px;
+      border-radius: 12px;
+    }
+
+    .details {
+      width: 226px;
+      margin-right: 12px;
+    }
+
+    h3 {
+      font-weight: 500;
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+
+    p {
+      color: #707173;
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+
+    .price {
+      font-size: 18px;
+      line-height: 115%;
+      color: #4496f7;
+    }
+
+    .address {
+      padding-top: 23px;
+      font-size: 14px;
+      padding-left: 46px;
+      position: relative;
+      margin-bottom: 26px;
+    }
+
+    .address::before {
+      position: absolute;
+      content: "";
+      display: block;
+      width: 24px;
+      height: 24px;
+      top: 26px;
+      left: 5px;
+      background-image: url(/src/assets/icons/map.svg);
+    }
+  }
+}

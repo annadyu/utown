@@ -1,0 +1,86 @@
+/* USER-FOOTER */
+
+.user-footer {
+  z-index: 100;
+  position: fixed;
+  bottom: 0;
+  background-color: #fff;
+  border-top: 0.5px solid #c3c3c3;
+  border-bottom: 0.5px solid #c3c3c3;
+  width: 100%;
+  display: flex;
+  // align-self: flex-end;
+  // justify-self: flex-end;
+  // margin-top: auto;
+  align-items: center;
+  justify-content: center;
+
+  ul {
+    display: flex;
+  }
+
+  li {
+    margin-right: 38px;
+    display: flex;
+    padding-top: 37px;
+    justify-content: center;
+    width: 92px;
+    height: 66px;
+  }
+
+  li:last-child {
+    margin-right: 0;
+  }
+
+  .footer-title {
+    color: #8d8d8d;
+    font-size: 14px;
+  }
+
+  .footer-home {
+    position: relative;
+  }
+
+  .footer-home::before {
+    position: absolute;
+    display: block;
+    content: "";
+    width: 24px;
+    height: 24px;
+    top: -25px;
+    left: 5px;
+    background-image: url(/src/assets/icons/Home.svg);
+  }
+
+  .footer-favourites {
+    position: relative;
+  }
+
+  .footer-favourites::before {
+    position: absolute;
+    display: block;
+    content: "";
+    width: 23px;
+    height: 23px;
+    top: -25px;
+    left: 20px;
+    background-image: url(/src/assets/icons/star-gray.svg);
+  }
+
+  .footer-profile {
+    position: relative;
+  }
+
+  .footer-profile::before {
+    position: absolute;
+    display: block;
+    content: "";
+    width: 25px;
+    height: 25px;
+    top: -27px;
+    left: 8px;
+    background-image: url(/src/assets/icons/Profile.svg);
+  }
+}
+
+/* USER-FOOTER */

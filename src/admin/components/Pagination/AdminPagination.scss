@@ -1,0 +1,41 @@
+.admin-pagination {
+  margin-top: 16px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+
+  &__nav {
+    width: 62px;
+    height: 40px;
+    font-size: 16px;
+    color: #abb5be;
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+
+    &:disabled {
+      opacity: 0.5;
+      cursor: default;
+    }
+  }
+
+  &__pages {
+    display: flex;
+    gap: 0;
+  }
+
+  &__page {
+    width: 38px;
+    height: 40px;
+    font-size: 16px;
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    color: #414141;
+
+    &.is-active {
+      background: #414141;
+      color: #fff;
+      border-color: #414141;
+    }
+  }
+}

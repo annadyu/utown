@@ -1,0 +1,281 @@
+@font-face {
+  font-family: "SF Pro Display";
+  src: url("../assets/fonts/SFPRODISPLAYREGULAR.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "SF Pro Display";
+  src: url("../assets/fonts/SFPRODISPLAYMEDIUM.OTF") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "SF Pro Display";
+  src: url("../assets/fonts/SFPRODISPLAYBOLD.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("/src/assets/fonts/Inter_18pt-Regular[1].woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("/src/assets/fonts/SFPRODISPLAYMEDIUM.OTF") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("/src/assets/fonts/Inter_18pt-Bold[1].woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+
+body {
+  // font-family:
+  //   "SF Pro Display",
+  //   -apple-system,
+  //   BlinkMacSystemFont,
+  //   "Segoe UI",
+  //   Roboto,
+  //   sans-serif;
+
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+
+/* reset css */
+* {
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+*,
+*:before,
+*:after {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+:focus,
+:active {
+  outline: none;
+}
+
+a:focus,
+a:active {
+  outline: none;
+}
+
+nav,
+footer,
+header,
+aside {
+  display: block;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-size: 100%;
+  line-height: 1;
+  -ms-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+input,
+button,
+textarea {
+  font-family: inherit;
+}
+
+input::-ms-clear {
+  display: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+button {
+  background: transparent;
+}
+
+button::-moz-focus-inner {
+  padding: 0;
+  border: 0;
+}
+
+a,
+a:visited {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+ul li {
+  list-style: none;
+}
+
+img {
+  vertical-align: top;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+html {
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+/* reset css */
+
+input:focus {
+  border: 1px solid #000000;
+}
+
+.login-btn {
+  border-radius: 10px;
+  width: 396px;
+  height: 64px;
+  background-color: #3776f6;
+  color: #ffffff;
+  font-size: 18px;
+  margin-bottom: 34px;
+}
+
+.error {
+  color: #b50000;
+  margin-bottom: 15px;
+}
+
+.container {
+  margin: 0 auto;
+  min-height: 100vh;
+  width: 428px;
+}
+
+.user {
+  margin: 0 auto;
+  min-height: 100vh;
+  width: 428px;
+}
+
+.instruction {
+  font-size: 16px;
+  color: #a7a9b7;
+  line-height: 160%;
+  margin-bottom: 69px;
+}
+
+.user-title {
+  font-weight: 500;
+  font-size: 30px;
+}
+
+.more-btn {
+  color: #897dd3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 75px;
+  height: 37px;
+  background-color: #d1caff;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.more-btn {
+  color: #897dd3;
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+  width: 75px;
+  height: 37px;
+  background-color: #d1caff;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+/* PASSWORD */
+
+.setting-header {
+  margin-top: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 25px;
+}
+
+.back-button {
+  margin-right: 151px;
+}
+
+.password h1 {
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.form-input {
+  border: 1px solid #e9e9e9;
+  border-radius: 10px;
+  width: 395px;
+  height: 60px;
+  padding-left: 11px;
+  margin-top: 8px;
+  margin-bottom: 15px;
+}
+
+.form-label {
+  font-weight: 500;
+  font-size: 18px;
+}
+
+.save-btn {
+  color: white;
+  background-color: #3776f6;
+  width: 396px;
+  height: 64px;
+  border-radius: 10px;
+  margin-top: 204px;
+}
+
+/* PASSWORD */

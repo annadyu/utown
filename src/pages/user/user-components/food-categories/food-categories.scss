@@ -1,0 +1,68 @@
+.food-categories {
+  margin-top: 80px;
+  margin-bottom: 20px;
+  width: 428px;
+
+  .categories-container {
+    max-width: 140px;
+  }
+  .categories-title {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 22px;
+    margin-top: 100px;
+    margin-bottom: 21px;
+  }
+
+  .categories-list {
+    display: flex;
+    margin-top: 22px;
+    display: flex;
+    margin-bottom: 37px;
+  }
+
+  .categories {
+    background-color: #f4f4f4;
+    border-radius: 15px;
+    max-width: 140px;
+    height: 190px;
+    margin-right: 10px;
+
+    h5 {
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 22px;
+      margin-left: 15px;
+    }
+
+    p {
+      font-size: 12px;
+      line-height: 22px;
+      margin-left: 15px;
+      color: #808080;
+    }
+
+    img {
+      width: 140px;
+      height: 140px;
+      border-top-left-radius: 15px;
+      border-top-right-radius: 15px;
+    }
+  }
+
+  .no-image-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #dadada;
+    width: 140px;
+    height: 140px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+
+    p {
+      color: #000;
+      margin-left: 0;
+    }
+  }
+}

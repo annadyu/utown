@@ -1,0 +1,119 @@
+.schedule {
+  padding: 0 16px;
+  h1 {
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 130%;
+    letter-spacing: 0px;
+    margin-top: 13px;
+    margin-bottom: 32px;
+  }
+
+  li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0px;
+    margin-bottom: 25px;
+  }
+
+  button {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0px;
+    color: #838383;
+  }
+
+  .edit-form {
+    padding: 0;
+    height: 100%;
+    position: absolute;
+    top: 98px;
+    left: 16px;
+    z-index: 100;
+    background-color: #fff;
+
+    .start {
+      display: flex;
+      flex-direction: column;
+    }
+    .end {
+      display: flex;
+      flex-direction: column;
+    }
+    input {
+      width: 396px;
+      height: 40px;
+      border-radius: 4px;
+      border: 2px solid #98a2b3;
+      margin-top: 6px;
+      margin-bottom: 19px;
+      padding-left: 19px;
+    }
+
+    .save-btn {
+      width: 396;
+      height: 64;
+      border-radius: 10px;
+      padding-top: 22px;
+      padding-bottom: 22px;
+      background-color: #3776f6;
+      color: #fff;
+    }
+  }
+
+  .day-off {
+    width: 396px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .hk-toggle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .hk-toggle span {
+    font-size: 13px;
+    opacity: 0.8;
+  }
+
+  .hk-toggle input {
+    display: none;
+  }
+  .hk-toggle label {
+    width: 47px;
+    height: 28px;
+    border-radius: 40px;
+    position: relative;
+    cursor: pointer;
+  }
+  .hk-toggle label::after {
+    content: "";
+    width: 24.8px;
+    height: 24.8px;
+    position: absolute;
+    top: 0.5px;
+    left: 2.3px;
+    border-radius: 50%;
+    transition: 0.35s;
+  }
+
+  .hk-tg-5 label {
+    background: #d9d9d9;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  .hk-tg-5 label::after {
+    background: #fff;
+  }
+  .hk-tg-5 input:checked + label::after {
+    transform: translateX(18px);
+  }
+}

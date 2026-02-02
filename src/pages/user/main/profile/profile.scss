@@ -1,0 +1,206 @@
+/* USER PROFILE */
+
+.profile {
+  background-color: #323232;
+
+  display: flex;
+  flex-direction: column;
+
+  .profile-container {
+    padding: 0 16px;
+  }
+  nav {
+    display: flex;
+    margin-bottom: 42px;
+  }
+
+  .profile-btn {
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: 24px;
+    color: white;
+  }
+
+  nav div {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    width: 95px;
+    height: 95px;
+    border-radius: 10px;
+    margin-right: 5px;
+  }
+
+  .profile-delivery {
+    position: relative;
+    background-color: #8475e8;
+  }
+
+  .profile-delivery::before {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 24px;
+    height: 24px;
+    top: 26px;
+    right: 33px;
+    background-image: url(/src/assets/icons/delivery.svg);
+  }
+
+  .profile-connections {
+    position: relative;
+    background-color: #36d6a4;
+  }
+
+  .profile-connections::before {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 24px;
+    height: 24px;
+    top: 26px;
+    right: 33px;
+    background-image: url(/src/assets/icons/mobile.svg);
+  }
+
+  .profile-services {
+    position: relative;
+    background-color: #1fbcdf;
+  }
+
+  .profile-services::before {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 24px;
+    height: 24px;
+    top: 26px;
+    right: 33px;
+    background-image: url(/src/assets/icons/services.svg);
+  }
+
+  .profile-jobs {
+    position: relative;
+    background-color: #f6a64f;
+  }
+
+  .profile-jobs::before {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 24px;
+    height: 24px;
+    top: 26px;
+    right: 33px;
+    background-image: url(/src/assets/icons/jobs.svg);
+  }
+
+  .profile-greeting {
+    color: #fff;
+    font-size: 20px;
+    padding-top: 33px;
+    margin-bottom: 27px;
+  }
+
+  .menu-item {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 25px;
+  }
+
+  .log-out {
+    position: relative;
+    color: #ff5959;
+    font-size: 18px;
+  }
+
+  .log-out::before {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 24px;
+    height: 24px;
+    top: 0px;
+    right: 78px;
+    background-image: url(/src/assets/icons/logout.svg);
+  }
+
+  .menu-account {
+    position: relative;
+  }
+
+  .menu-account::before {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 24px;
+    height: 24px;
+    top: -2px;
+    left: -36px;
+    background-image: url(/src/assets/icons/profile-circle.svg);
+  }
+
+  .menu-info {
+    position: relative;
+  }
+
+  .menu-info::before {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 24px;
+    height: 24px;
+    top: -2px;
+    left: -36px;
+    background-image: url(/src/assets/icons/setting-2.svg);
+  }
+
+  .menu-fav {
+    position: relative;
+  }
+
+  .menu-fav::before {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 24px;
+    height: 24px;
+    top: -2px;
+    left: -36px;
+    background-image: url(/src/assets/icons/star.svg);
+  }
+
+  .menu-support {
+    position: relative;
+  }
+
+  .menu-support::before {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 24px;
+    height: 24px;
+    top: -2px;
+    left: -36px;
+    background-image: url(/src/assets/icons/sms-tracking.svg);
+  }
+
+  .menu {
+    margin-left: 45px;
+  }
+
+  .user-profile header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding-bottom: 11px;
+    height: 97px;
+  }
+
+  .logo {
+    margin-right: 146px;
+  }
+}
+
+/* USER PROFILE */

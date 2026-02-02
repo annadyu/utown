@@ -1,0 +1,21 @@
+  .establishment-list {
+    display: flex;
+    margin-bottom: 39px;
+  }
+
+  .establishment {
+    background-color: #f4f4f4;
+    max-width: 190px;
+    max-height: 220px;
+    border: 1px solid #eaeaea;
+    border-radius: 15px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+
+    img {
+      max-width: 245px;
+      max-height: 126px;
+      border-top-left-radius: 15px;
+      border-top-right-radius: 15px;
+    }
+  }

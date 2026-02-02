@@ -1,0 +1,288 @@
+/* USER MAINPAGE */
+
+.main-page {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(
+    76.13deg,
+    #5fd3f8 4.97%,
+    #3471f5 52.98%,
+    #e467f1 100%
+  );
+
+  .user-main--container {
+    padding: 0 16px;
+    border-radius: 15px 15px 0 0;
+    border-top: 1px solid #fff;
+    padding-bottom: 90px;
+    background-color: #fff;
+  }
+
+  .main-header {
+    display: flex;
+  }
+
+  .user-orders {
+    margin-left: 13px;
+    background-color: #00164e;
+    border-radius: 15px;
+    width: 148px;
+    height: 95px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .user-orders-btn {
+    margin-left: 30px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 84px;
+    color: white;
+    font-weight: 400;
+    font-size: 18px;
+  }
+
+  .user-greeting {
+    margin-top: 22px;
+    margin-left: 16px;
+    margin-bottom: 15px;
+  }
+
+  .user-title {
+    font-weight: 500;
+    font-size: 30px;
+  }
+
+  .user-weather {
+    background-color: #f5f5f5;
+    width: 235px;
+    height: 95px;
+    border-radius: 15px;
+  }
+
+  .weather-city {
+    position: relative;
+    font-size: 16px;
+    margin-left: 38px;
+    margin-top: 8px;
+    margin-bottom: 7px;
+    position: relative;
+  }
+
+  .weather-city::before {
+    position: absolute;
+    display: block;
+    width: 12px;
+    height: 12px;
+    content: "";
+    top: 2px;
+    left: -18px;
+    background-image: url(/src/assets/icons/map-pin.svg);
+  }
+
+  .weather-temp {
+    position: relative;
+    font-size: 30px;
+    margin-left: 23px;
+  }
+
+  .weather-temp::after {
+    position: absolute;
+    display: block;
+    width: 18px;
+    height: 18px;
+    content: "";
+    top: 5px;
+    right: 120px;
+    background-image: url(/src/assets/icons/sunny.svg);
+  }
+
+  .details-desc {
+    font-size: 12px;
+    margin-top: 5px;
+    margin-left: 23px;
+  }
+
+  .details-weather {
+    font-size: 12px;
+    margin-left: 110px;
+  }
+
+  main {
+    margin-top: 33px;
+  }
+
+  nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-bottom: 33px;
+  }
+
+  nav div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 196px;
+    height: 95px;
+    border-radius: 10px;
+    margin-bottom: 4px;
+  }
+
+  .user-orders-btn {
+    position: relative;
+  }
+
+  .user-orders-btn::before {
+    position: absolute;
+    display: block;
+    width: 24px;
+    height: 24px;
+    content: "";
+    top: 37px;
+    left: -35px;
+    background-image: url(/src/assets/icons/shopping-cart.svg);
+  }
+
+  .food-delivery {
+    padding-top: 33px;
+    position: relative;
+    background-color: #8475e8;
+  }
+
+  .food-delivery::before {
+    position: absolute;
+    display: block;
+    width: 24px;
+    height: 24px;
+    content: "";
+    top: 25px;
+    left: 86px;
+    background-image: url(/src/assets/icons/delivery.svg);
+  }
+
+  .food-delivery-btn {
+    color: #fff;
+  }
+
+  .user-connection {
+    padding-top: 33px;
+    position: relative;
+    background-color: #36d6a4;
+  }
+
+  .user-connection::before {
+    position: absolute;
+    display: block;
+    width: 24px;
+    height: 24px;
+    content: "";
+    top: 25px;
+    left: 86px;
+    background-image: url(/src/assets/icons/mobile.svg);
+  }
+
+  .connection-btn {
+    color: #fff;
+  }
+
+  .user-services {
+    padding-top: 33px;
+    position: relative;
+    background-color: #1fbcdf;
+  }
+
+  .user-services::before {
+    position: absolute;
+    display: block;
+    width: 24px;
+    height: 24px;
+    content: "";
+    top: 25px;
+    left: 86px;
+    background-image: url(/src/assets/icons/services.svg);
+  }
+
+  .services-btn {
+    color: #fff;
+  }
+
+  .user-jobs {
+    padding-top: 33px;
+    position: relative;
+    background-color: #f6a64f;
+  }
+
+  .user-jobs-btn {
+    color: #fff;
+  }
+
+  .user-jobs::before {
+    position: absolute;
+    display: block;
+    width: 24px;
+    height: 24px;
+    content: "";
+    top: 25px;
+    left: 86px;
+    background-image: url(/src/assets/icons/jobs.svg);
+  }
+
+  .promotion-list {
+    // display: flex;
+    margin-bottom: 37px;
+  }
+
+  .promotion {
+    margin-right: 8px;
+    max-width: 180px;
+    height: 115px;
+    border-radius: 15px;
+    border: 1px solid #eaeaea;
+  }
+
+  header {
+    border-radius: 15px 15px 0 0;
+    border-top: 1px solid #fff;
+  }
+
+  h1 {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 22px;
+  }
+
+  .delivery-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+  }
+
+  .swiper {
+    width: 100%;
+    height: 100%;
+  }
+
+  .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+
+    /* Center slide text vertically */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  // .swiper-slide img {
+  //   display: block;
+  //   width: 100%;
+  //   height: 100%;
+  //   object-fit: cover;
+  // }
+}
+
+/* USER MAINPAGE */

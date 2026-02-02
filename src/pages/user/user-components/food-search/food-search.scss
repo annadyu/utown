@@ -1,0 +1,164 @@
+.search {
+  line-height: 22px;
+
+  .search-input-wrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+
+    .filters-btn.active {
+      background-color: #867bd0;
+      color: #fff;
+    }
+
+    .filter {
+      position: absolute;
+      top: 16px;
+      right: 11px;
+    }
+
+    .filter.active {
+      color: #fff;
+    }
+
+    .search-icon {
+      position: absolute;
+      top: 16px;
+      left: 13px;
+    }
+  }
+
+  .search-input {
+    width: 396px;
+    height: 55px;
+    background-color: #f3f3f3;
+    color: #858585;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    // position: absolute;
+    padding-left: 40px;
+  }
+
+  // .search-input-wrapper svg {
+  //   position: absolute;
+  // }
+
+  .filter-btn {
+    display: none;
+    top: -70px;
+    right: -351px;
+    position: relative;
+    width: 45px;
+    height: 55px;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+  }
+
+  .filter-btn.show {
+    display: block;
+  }
+
+  .filter-btn.active {
+    background-color: #8a7ed6;
+  }
+
+  ul {
+    margin-top: 37px;
+    z-index: 999;
+    background-color: #fff;
+  }
+
+  li {
+    height: 65px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 35px;
+  }
+
+  img {
+    width: 65px;
+    height: 65px;
+    border-radius: 10px;
+    margin-right: 18px;
+  }
+
+  h5 {
+    font-weight: 700;
+    font-size: 16px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  span {
+    color: #808080;
+    font-size: 14px;
+  }
+}
+
+.search.active {
+  min-height: 100vh;
+  width: 428px;
+  background-color: #fff;
+  z-index: 100;
+
+  .search-text {
+    color: #929292;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 33px;
+    text-align: center;
+    margin-top: 87px;
+  }
+
+  .filter-container {
+    height: 100vh;
+    z-index: 999;
+
+    h2 {
+      font-weight: 600;
+      font-size: 24px;
+      line-height: 33px;
+      margin-bottom: 20px;
+    }
+
+    h3 {
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 33px;
+      margin-bottom: 20px;
+    }
+
+    button {
+      margin-right: 6px;
+      background-color: #f2f2f2;
+      padding: 0 20px;
+      height: 37px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      border-radius: 25px;
+    }
+
+    .sort-box {
+      display: flex;
+      align-items: center;
+    }
+
+    .filter-box {
+      display: flex;
+      align-items: center;
+      margin-bottom: 36px;
+    }
+  }
+
+  .result-box {
+    display: flex;
+  }
+}

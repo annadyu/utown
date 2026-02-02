@@ -1,0 +1,43 @@
+.admin-page-header {
+  margin-top: 50px;
+  margin-left: 24px;
+  margin-right: 24px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 39px;
+
+  &__row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  &__title {
+    font-weight: 700;
+    font-size: 40px;
+    color: #000000;
+  }
+
+  &__breadcrumbs {
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    font-size: 16px;
+    gap: 6px;
+  }
+}
+
+.breadcrumb {
+  &--link {
+    color: #7749f8;
+  }
+
+  &--current {
+    color: #68717a;
+  }
+
+  &__separator {
+    color: #68717a;
+  }
+}

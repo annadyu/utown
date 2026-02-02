@@ -1,0 +1,40 @@
+.order-table {
+  padding: 0 16px;
+  .header {
+    margin-top: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  h1 {
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 130%;
+    margin-bottom: 18px;
+  }
+
+  .orders-btn-box {
+    display: flex;
+    align-items: center;
+    margin-bottom: 34px;
+  }
+
+  .new-btn {
+    background-color: #353535;
+    width: 214px;
+    height: 42px;
+    color: #fff;
+    font-size: 16px;
+    line-height: 22px;
+    border-radius: 10px;
+  }
+
+  .completed-btn {
+    border: 1px solid #898989;
+    border-radius: 10px;
+    width: 172px;
+    height: 42px;
+    margin-left: 10px;
+  }
+}
